@@ -2,7 +2,7 @@
 
 Banco de dados relacional fictício de um hospital, feito em **MySQL**. Cobre funcionários, pacientes, internações, leitos, banco de sangue, prontuários, consultas e procedimentos.
 
-## 📋 O que o banco contém
+## 🕵️‍♀️ O que o banco contém
 
 - **Pessoal:** `Funcionarios` (com especializações `Medicos`, `Enfermeiros` e `Atendente`) e `Setor`, que tem um funcionário como gestor.
 - **Estrutura física:** `Sala`, `Ala`, `Leito`, `UTI_adulto` e `UTI_pediatrica`.
@@ -14,7 +14,7 @@ Banco de dados relacional fictício de um hospital, feito em **MySQL**. Cobre fu
 
 ![Diagrama Entidade-Relacionamento (DER)](assets/der_hospital.png)
 
-## ▶️ Como usar
+## 😊 Como usar
 
 1. Abra o MySQL Workbench (ou outro cliente MySQL).
 2. Execute o arquivo `hospital.sql`. Ele cria o banco, as tabelas e insere dados de exemplo.
@@ -24,6 +24,6 @@ Banco de dados relacional fictício de um hospital, feito em **MySQL**. Cobre fu
 SELECT nome, convenio FROM Paciente;
 ```
 
-## 🛠️ Tecnologias
+## 👩‍💻 Tecnologias
 
 SQL · MySQL · Modelagem relacional
